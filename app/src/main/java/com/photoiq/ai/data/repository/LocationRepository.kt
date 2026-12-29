@@ -4,6 +4,7 @@ import android.Manifest
 import android.annotation.SuppressLint
 import android.content.Context
 import android.content.pm.PackageManager
+import android.location.Location
 import androidx.core.content.ContextCompat
 import com.google.android.gms.location.LocationServices
 import com.google.android.gms.location.Priority
@@ -37,7 +38,7 @@ class LocationRepository @Inject constructor(
     suspend fun getOneTimeGoldenHourInfo(): SolarGoldenHourInfo? {
         if (!hasLocationPermission()) return null
         val client = LocationServices.getFusedLocationProviderClient(context)
-        val location = suspendCancellableCoroutine { cont ->
+        val location = suspendCancellableCoroutine<Location?> { cont ->
             val cts = CancellationTokenSource()
             client.getCurrentLocation(Priority.PRIORITY_BALANCED_POWER_ACCURACY, cts.token)
                 .addOnSuccessListener { loc ->

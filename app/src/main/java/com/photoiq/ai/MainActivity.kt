@@ -15,6 +15,7 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
 import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
@@ -217,7 +218,7 @@ fun PhotoIQRoot(viewModel: MainViewModel = hiltViewModel()) {
                             onLocationToggle = viewModel::setLocationEnabled,
                             onGridDefaultChange = viewModel::setGridDefault,
                             onLevelDefaultChange = viewModel::setLevelDefault,
-                            onBackendUrlChange = viewModel::setBackendUrl,
+                            onBackendUrlChange = viewModel::setBackendBaseUrl,
                             onLanguageChange = viewModel::setLanguageCode,
                             onVoiceInputChange = viewModel::setVoiceInputEnabled,
                             onClearCache = viewModel::clearAnalysisCache

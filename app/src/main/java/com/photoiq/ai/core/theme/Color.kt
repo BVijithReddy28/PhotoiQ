@@ -1,0 +1,36 @@
+package com.photoiq.ai.core.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Cinematic Dark Theme Tokens (Primary Visual Identity)
+val DarkBackground = Color(0xFF070911)
+val DarkBackgroundElevated = Color(0xFF0D111D)
+val DarkSurface = Color(0xFF121728)
+val DarkSurfaceVariant = Color(0xFF1A2036)
+val DarkBorder = Color(0x2694A3B8)
+val DarkTextPrimary = Color(0xFFF8FAFC)
+val DarkTextSecondary = Color(0xFFA8B3CF)
+val DarkTextMuted = Color(0xFF6B7899)
+
+// Brand Accents (Reference Matched: Lavender-Purple, Sapphire Blue, Warm Gold)
+val PurpleAccent = Color(0xFFC084FC)
+val PurpleDeep = Color(0xFF7C3AED)
+val BlueAccent = Color(0xFF38BDF8)
+val BlueDeep = Color(0xFF0284C7)
+val GoldAccent = Color(0xFFF5C451)
+val GoldWarm = Color(0xFFD97706)
+val EmeraldSuccess = Color(0xFF10B981)
+val CoralDanger = Color(0xFFF43F5E)
+
+// Polished Light Theme Tokens (Purpose-designed, not inverted)
+val LightBackground = Color(0xFFF5F7FB)
+val LightBackgroundElevated = Color(0xFFEBEEF6)
+val LightSurface = Color(0xFFFFFFFF)
+val LightSurfaceVariant = Color(0xFFE6EAF4)
+val LightBorder = Color(0x1A0F172A)
+val LightTextPrimary = Color(0xFF0F172A)
+val LightTextSecondary = Color(0xFF475569)
+val LightTextMuted = Color(0xFF64748B)
+val LightPurpleAccent = Color(0xFF7E22CE)
+val LightBlueAccent = Color(0xFF0369A1)
+val LightGoldAccent = Color(0xFFB45309)
